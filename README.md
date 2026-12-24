@@ -21,7 +21,7 @@ The entire application lives inside a single `index.html` file with no external 
 ## Usage
 
 ### Online
-Open the deployed page directly in your browser:
+Open the deployed page directly in your browser: https://cybr-011.github.io/PLV-BSA-Study-Hub/
 
 
 ### Offline
